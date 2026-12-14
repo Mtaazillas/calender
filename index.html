@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mtaazillas Clean-up Crew · December 2026</title>
+<meta name="description" content="Mtaazillas December 2026 clean-up calendar, meeting and party ideas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--card:#fff;--cardb:#111;--text:#0a0a0a;--muted:#6b6b6b;--ink:#0a0a0a;--onink:#fff;--soft:#f3f3f3;--cell:#fff;--shadow:6px 6px 0 #0a0a0a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#000;--cardb:#f2f2f2;--text:#fafafa;--muted:#a0a0a0;--ink:#fafafa;--onink:#000;--soft:#161616;--cell:#000;--shadow:6px 6px 0 #fafafa;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--card:#000;--cardb:#f2f2f2;--text:#fafafa;--muted:#a0a0a0;--ink:#fafafa;--onink:#000;--soft:#161616;--cell:#000;--shadow:6px 6px 0 #fafafa;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45;background:var(--bg);background-image:radial-gradient(var(--muted) .6px,transparent .6px);background-size:22px 22px;background-attachment:fixed}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+.hero{padding:26px 6px 8px}
+.eyebrow{display:inline-block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--onink);background:var(--ink);padding:5px 12px;border-radius:99px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(2.2rem,7vw,4rem);line-height:1.02;margin:14px 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0;max-width:560px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+.stat{background:var(--card);border:2px solid var(--cardb);border-radius:16px;padding:10px 16px;box-shadow:var(--shadow);min-width:120px}
+.stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.6rem;line-height:1.1}
+.stat span{font-size:.74rem;color:var(--muted)}
+.who{margin:18px 0 14px}
+.who label{display:block;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}
+.who input{max-width:320px}
+.tabs{display:flex;gap:6px;background:var(--card);border:2px solid var(--cardb);padding:5px;border-radius:99px;width:max-content;max-width:100%;overflow-x:auto;margin:6px 0 16px}
+.tab{border:none;background:none;color:var(--text);font:inherit;font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--ink);color:var(--onink)}
+.layout{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:860px){.layout{grid-template-columns:1.25fr 1fr}}
+.card{background:var(--card);border:2px solid var(--cardb);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.mhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.mhead h2{font-family:Fraunces,Georgia,serif;font-size:1.7rem;margin:0}
+.mhead small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
+.dow{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);text-align:center;padding-bottom:2px;font-weight:600}
+.day{position:relative;aspect-ratio:1/1.05;min-height:54px;border:1.5px solid var(--cardb);border-radius:12px;background:var(--cell);color:var(--text);cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:7px 8px;font:inherit;text-align:left;transition:transform .12s,background .12s,color .12s}
+.day:hover{transform:translate(-2px,-2px);background:var(--soft);box-shadow:3px 3px 0 var(--ink)}
+.day.empty{border:none;background:none;cursor:default;pointer-events:none}
+.day .n{font-weight:700;font-size:1rem}
+.day.past{opacity:.45}
+.day.today{box-shadow:inset 0 0 0 2px var(--ink)}
+.day.today::after{content:"TODAY";position:absolute;top:5px;right:6px;font-size:.5rem;font-weight:800;letter-spacing:.08em}
+.day.done{background:var(--ink);color:var(--onink);opacity:1}
+.day.done .n{color:var(--onink)}
+.day .tag{font-size:.6rem;font-weight:800;line-height:1.15;letter-spacing:.03em}
+.day.sel{outline:3px dashed var(--ink);outline-offset:3px}
+.dots{display:flex;gap:3px;flex-wrap:wrap;align-items:center}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.dots em{font-style:normal;font-size:.66rem;font-weight:800}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.76rem;color:var(--muted);margin-top:14px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1.5px solid var(--cardb)}
+h3{font-family:Fraunces,Georgia,serif;font-size:1.3rem;margin:0 0 4px}
+.hint{color:var(--muted);font-size:.85rem;margin:0 0 12px}
+.banner{background:var(--ink);color:var(--onink);border-radius:14px;padding:10px 12px;font-size:.86rem;margin-bottom:12px}
+textarea,input{width:100%;font:inherit;color:var(--text);background:var(--cell);border:2px solid var(--cardb);border-radius:12px;padding:10px 12px;outline:none}
+textarea:focus,input:focus{box-shadow:3px 3px 0 var(--ink)}
+textarea{min-height:84px;resize:vertical;margin-top:8px}
+.btn{margin-top:10px;background:var(--ink);color:var(--onink);border:2px solid var(--ink);border-radius:12px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--muted)}
+.post{display:flex;gap:12px;border:1.5px solid var(--cardb);background:var(--cell);border-radius:16px;padding:12px 14px;margin-top:10px;animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--onink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem}
+.pbody{min-width:0;flex:1}
+.pwho{font-weight:800;font-size:1rem}
+.when{color:var(--muted);font-size:.74rem;margin-left:8px}
+.txt{white-space:pre-wrap;margin:4px 0 6px;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.link{background:none;border:none;color:var(--muted);font:inherit;font-size:.76rem;cursor:pointer;padding:0;text-decoration:underline}
+.like{border:1.5px solid var(--cardb);background:var(--cell);color:var(--text);border-radius:99px;padding:4px 11px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.like.on{background:var(--ink);color:var(--onink)}
+.note{color:var(--muted);font-size:.86rem}
+.hide{display:none}
+.prompts{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px}
+.prompts button{background:var(--soft);color:var(--text);border:1.5px solid var(--cardb);border-radius:99px;padding:5px 11px;font:inherit;font-size:.76rem;cursor:pointer}
+@media(max-width:520px){.grid{gap:4px}.day{padding:5px;border-radius:9px;min-height:46px}.day .tag{font-size:.5rem}}
+.btn.alt{background:var(--cell);color:var(--text)}
+.cfg{display:none}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <span class="eyebrow">Mtaazillas group planning</span>
+    <h1>Clean-up Crew<br>December 2026</h1>
+    <p class="sub">Pick a date for our next clean-up, share ideas for the Wednesday meeting and a small group party. Your message goes to the group on WhatsApp with your name on it.</p>
+    <div class="stats">
+      <div class="stat"><b>1</b><span>Clean-up done (12 Dec)</span></div>
+      <div class="stat"><b>16 Dec</b><span>Group meeting (Wed)</span></div>
+    </div>
+  </header>
+  <div class="who"><label for="nm">Your name</label><input id="nm" maxlength="40" placeholder="Type your name so everyone knows who posted"></div>
+  <div class="who" id="extra" style="display:none"><a class="btn alt" id="formLink" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Open the group form</a> <a class="btn alt" id="sheetLink" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">See everyone's answers</a></div>
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-t="cal">📅 Calendar</button>
+    <button class="tab" data-t="meeting">🗣️ December meeting</button>
+    <button class="tab" data-t="party">🎉 Group party</button>
+  </nav>
+  <div id="status" class="note"></div>
+
+  <section id="v-cal" class="layout">
+    <div class="card">
+      <div class="mhead"><h2>December 2026</h2><small>Tap a date</small></div>
+      <div class="grid" id="dows"></div>
+      <div class="grid" id="grid" style="margin-top:7px"></div>
+      <div class="legend"><span><i style="background:var(--ink)"></i>Clean-up done</span><span><i style="border-style:dashed"></i>Selected</span></div>
+    </div>
+    <div class="card">
+      <h3 id="ptitle">Select a date</h3>
+      <p class="hint" id="phint">Tap any date, then say why it works for you.</p>
+      <div id="doneBanner" class="banner hide">✅ We did our group clean-up on Saturday 12 December 2026. It is the only one so far. Tell the group how it went.</div>
+      <div id="meetBanner" class="banner hide">🗣️ Group meeting: we review the 12 December clean-up and plan the next activity for December.</div>
+      <div id="dcomp" class="hide">
+        <textarea id="dtx" maxlength="500" placeholder="Why does this date work for you?"></textarea>
+        <button class="btn" id="dsend" type="button">Send to the group on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-meeting" class="card hide">
+    <h3>What can we do at the December meeting?</h3>
+    <p class="hint">Agenda ideas, plans for the next clean-up, tools we need, new projects.</p>
+    <div class="prompts" data-for="mtx"><button>Plan the next clean-up</button><button>Review the 12 Dec clean-up</button><button>Tools and bins we need</button><button>Welcome new members</button></div>
+    <textarea id="mtx" maxlength="500" placeholder="My idea for the meeting…"></textarea>
+    <button class="btn" id="msend" type="button">Send to the group on WhatsApp</button>
+  </section>
+
+  <section id="v-party" class="card hide">
+    <h3>Small group party ideas</h3>
+    <p class="hint">Something small to celebrate our work together. Food, music, games, place, date.</p>
+    <div class="prompts" data-for="ptx"><button>Shared meal after clean-up</button><button>Music and games</button><button>Bring-a-dish potluck</button><button>Awards for helpers</button></div>
+    <textarea id="ptx" maxlength="500" placeholder="My party idea…"></textarea>
+    <button class="btn" id="psend" type="button">Send to the group on WhatsApp</button>
+  </section>
+</main>
+<script>
+// ---- OPTIONAL SETTINGS: paste your links between the quotes ----
+var FORM_URL  = "";   // your Google Form link (optional)
+var SHEET_URL = "";   // your Google Sheet link with the answers (optional)
+// ----------------------------------------------------------------
+(function(){
+  var Y=2026,M=11,DONE=12,MEET=16,TODAY=14,sel=null;
+  var dn=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var $=function(i){return document.getElementById(i)};
+  try{var sv=localStorage.getItem("cc_name");if(sv)$("nm").value=sv}catch(e){}
+  $("nm").addEventListener("input",function(){try{localStorage.setItem("cc_name",$("nm").value.trim())}catch(e){}});
+  if(FORM_URL||SHEET_URL){$("extra").style.display="block";if(FORM_URL)$("formLink").href=FORM_URL;else $("formLink").style.display="none";if(SHEET_URL)$("sheetLink").href=SHEET_URL;else $("sheetLink").style.display="none"}
+  ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].forEach(function(d){var e=document.createElement("div");e.className="dow";e.textContent=d;$("dows").appendChild(e)});
+  document.querySelectorAll(".tab").forEach(function(b){b.addEventListener("click",function(){
+    document.querySelectorAll(".tab").forEach(function(x){x.classList.toggle("on",x===b)});
+    ["cal","meeting","party"].forEach(function(k){$("v-"+k).classList.toggle("hide",k!==b.dataset.t)});
+  })});
+  document.querySelectorAll(".prompts").forEach(function(p){p.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){var t=$(p.dataset.for);t.value=(t.value?t.value+"\n":"")+b.textContent+": ";t.focus()})})});
+  function drawGrid(){
+    var g=$("grid");g.textContent="";
+    var off=(new Date(Y,M,1).getDay()+6)%7;
+    for(var i=0;i<off;i++){var e=document.createElement("div");e.className="day empty";g.appendChild(e)}
+    for(var d=1;d<=31;d++){
+      var b=document.createElement("button");b.type="button";
+      b.className="day"+(d===DONE?" done":"")+(d<TODAY&&d!==DONE?" past":"")+(d===TODAY?" today":"")+(sel===d?" sel":"");
+      var n=document.createElement("span");n.className="n";n.textContent=d;b.appendChild(n);
+      var bot=document.createElement("div");
+      if(d===DONE||d===MEET){var t=document.createElement("span");t.className="tag";t.textContent=d===DONE?"🧹 CLEAN-UP DONE":"🗣️ MEETING";bot.appendChild(t)}
+      b.appendChild(bot);
+      (function(x){b.addEventListener("click",function(){sel=x;drawGrid();drawPanel()})})(d);
+      g.appendChild(b);
+    }
+  }
+  function drawPanel(){
+    if(sel==null)return;
+    $("ptitle").textContent=dn[new Date(Y,M,sel).getDay()]+" "+sel+" December";
+    $("phint").classList.add("hide");$("dcomp").classList.remove("hide");
+    $("doneBanner").classList.toggle("hide",sel!==DONE);
+    $("meetBanner").classList.toggle("hide",sel!==MEET);
+    $("dtx").placeholder=sel===DONE?"How did the clean-up go? What did we do well?":"Why does this date work for you?";
+  }
+  function send(label,ta){
+    var name=$("nm").value.trim(),text=ta.value.trim();
+    if(!name){$("status").textContent="Please type your name at the top first.";$("nm").focus();return}
+    if(!text){$("status").textContent="Write your message first.";return}
+    $("status").textContent="";
+    var msg="*Mtaazillas December plans*\n"+label+"\nFrom: "+name+"\n"+text;
+    window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank");
+  }
+  $("dsend").addEventListener("click",function(){if(sel==null){$("status").textContent="Pick a date first.";return}send("Date: "+dn[new Date(Y,M,sel).getDay()]+" "+sel+" December 2026",$("dtx"))});
+  $("msend").addEventListener("click",function(){send("December meeting idea",$("mtx"))});
+  $("psend").addEventListener("click",function(){send("Group party idea",$("ptx"))});
+  drawGrid();
+})();
+</script>
+</body>
+</html>
